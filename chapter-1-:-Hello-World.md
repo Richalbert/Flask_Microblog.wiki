@@ -41,7 +41,7 @@ sous Windows
 `(venv) $ pip freeze > requirements.txt `
 
 
-## Resume
+# Resume
 
 1. cloner le projet: `git clone https://github.com/Richalbert/Flask_Microblog.git`
 2. se deplacer dans le projet: `cd Flask_Microblog`
