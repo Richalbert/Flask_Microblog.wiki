@@ -50,5 +50,6 @@ sous Windows
 5. installer les modules du projet: `pip install -r requirements.txt`
 6. basculer dans Visual Studio Code: `code .`
 7. ctrl+schift+p : `Python: Select Interpreter` (choisir .venv)
+8. ouvrir un Terminal: `Terminal > New terminal`
 
 
