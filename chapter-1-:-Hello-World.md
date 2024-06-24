@@ -52,4 +52,6 @@ sous Windows
 7. ctrl+schift+p : `Python: Select Interpreter` (choisir .venv)
 8. ouvrir un Terminal: `Terminal > New terminal`
 
+# Hello world
 
+- En Python, un sous-répertoire contenant un fichier __init__.py est considéré comme un package et peut être importé
