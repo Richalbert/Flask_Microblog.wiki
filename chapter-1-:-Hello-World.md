@@ -47,8 +47,8 @@ sous Windows
 2. se deplacer dans le projet: `cd Flask_Microblog`
 3. creer un environnement virtuel: `python -m venv .venv`
 4. activer l'environnement virtuel: `.venv\Scripts\activate`
-5. installer le module du projet: pip install -r requirements.txt
-6.basculer dans Visual Studio Code: `code .`
+5. installer les modules du projet: `pip install -r requirements.txt`
+6. basculer dans Visual Studio Code: `code .`
 
 
 
