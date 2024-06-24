@@ -24,7 +24,7 @@
 
 sous Linux
 
-.v`$ source venv/bin/activate`
+`$ source venv/bin/activate`
 
 `(venv) $ _`
 
@@ -39,3 +39,16 @@ sous Windows
 `(venv) $ pip install flask`
 
 `(venv) $ pip freeze > requirements.txt `
+
+
+## Resume
+
+1. cloner le projet: `git clone https://github.com/Richalbert/Flask_Microblog.git`
+2. se deplacer dans le projet: `cd Flask_Microblog`
+3. creer un environnement virtuel: `python -m venv .venv`
+4. activer l'environnement virtuel: `.venv\Scripts\activate`
+5. installer le module du projet: pip install -r requirements.txt
+6.basculer dans Visual Studio Code: `code .`
+
+
+
