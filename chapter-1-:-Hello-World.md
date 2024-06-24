@@ -49,6 +49,6 @@ sous Windows
 4. activer l'environnement virtuel: `.venv\Scripts\activate`
 5. installer les modules du projet: `pip install -r requirements.txt`
 6. basculer dans Visual Studio Code: `code .`
-
+7. ctrl+schift+p : `Python: Select Interpreter` (choisir .venv)
 
 
