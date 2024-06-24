@@ -7,3 +7,4 @@ Source du tuto : [Flask Mega-Tutorial](https://blog.miguelgrinberg.com/post/the-
 
 ## QQ Remarques
 - Une app devient un package lorsque il y a un fichier __init__.py dans son repertoire
+- un sous-répertoire contenant un fichier __init__.py est considéré comme un package et peut être importé
