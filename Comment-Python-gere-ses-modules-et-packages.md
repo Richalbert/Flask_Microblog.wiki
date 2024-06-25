@@ -1,0 +1,34 @@
+# Comment Python gère ses modules et packages
+
+soit le fichier ** app/__init__.py**
+
+`from flask import Flask`
+`app = Flask(__name__)`
+`from app import routes`
+
+il y a le **package app** et il y a l'**instance app**
+
+1. le package app
+
+- le **dossier app** contient le fichier **__init__.py** et cela dit a Python de considérer ce dossier comme un package
+
+2. l'instance app
+
+- c'est un objet de la classe Flask
+- le constructeur recoit __name__ pour signaler ou se trouve les fichiers templates, static par exemple
+
+3. Precision entre module et package
+
+- on ecrit: `from <package> import <module>`
+- un module est un **fichier** contenant des classes, des fonctions, des variables
+- un package est un **dossier **contenant le fichier __init__.py qui peut contenir des modules ou sous repertoires
+
+myproject/
+│
+├── run.py
+└── app/
+    ├── __init__.py
+    ├── routes.py
+    └── models.py
+
+- par exemple, ici **app **et un package (car contient le fichier __init__.py) qui contient les modules **routes.py** et **models.py**
