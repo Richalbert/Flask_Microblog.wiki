@@ -23,12 +23,7 @@ il y a le **package app** et il y a l'**instance app**
 - un module est un **fichier** contenant des classes, des fonctions, des variables
 - un package est un **dossier **contenant le fichier __init__.py qui peut contenir des modules ou sous repertoires
 
-myproject/
-│
-├── run.py
-└── app/
-    ├── __init__.py
-    ├── routes.py
-    └── models.py
+![image](https://github.com/Richalbert/Flask_Microblog/assets/40654401/79cb02d8-a6ec-4fd6-9532-0da3bbc0bfa6)
+
 
 - par exemple, ici **app **et un package (car contient le fichier __init__.py) qui contient les modules **routes.py** et **models.py**
