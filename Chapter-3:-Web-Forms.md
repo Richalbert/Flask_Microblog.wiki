@@ -38,3 +38,6 @@ On definit les formulaires en Python, et
 ## la securite
 
 - via le fichier __init__.py
+- la protection Cross-Site Request Forgery evite les attaque CSRF
+
+
