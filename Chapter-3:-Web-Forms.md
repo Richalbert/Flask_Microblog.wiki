@@ -1,3 +1,5 @@
+[Source du chapitre 3](https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-iii-web-forms)
+
 ## l'extension Flask-WTF
 
 [Quickstart](https://flask-wtf.readthedocs.io/en/1.2.x/quickstart/)
