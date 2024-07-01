@@ -47,3 +47,35 @@ migrate = Migrate(app, db)
 
 from app import routes, models
 ```
+
+Database Models
+===============
+
+- les donnees de la bdd sont representees par des classes
+- l'ORM se charge des traductions en tables
+
+[la modelisation avec looping-mcd](https://www.looping-mcd.fr/)
+
+![image](https://github.com/Richalbert/Flask_Microblog/assets/40654401/445add01-30af-4383-bb5b-4be70d668ec3)
+
+`app/models.py`
+
+```python
+from typing import Optional
+import sqlalchemy as sa
+import sqlalchemy.orm as so
+from app import db
+
+class User(db.Model):
+    id: so.Mapped[int] = so.mapped_column(primary_key=True)
+    username: so.Mapped[str] = so.mapped_column(sa.String(64), index=True, unique=True)
+    email: so.Mapped[str] = so.mapped_column(sa.String(120), index=True, unique=True)
+    password_hash: so.Mapped[Optional[str]] = so.mapped_column(sa.String(256))
+
+    def __repr__(self):
+        return '<User {}>'.format(self.username)
+```
+
+- la classe User herite de `db.Model`, la classe de base de tous les models SQLAlchemy
+- la classe definit plusieurs champs, id, username, ... comme variables de classe
+- qui seront les colonnes de la table User
